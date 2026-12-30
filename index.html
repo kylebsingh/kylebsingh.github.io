@@ -21,97 +21,71 @@
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⟨⟩</text></svg>">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="site-wrapper">
-    <div class="left-column">
-      <div class="intro">
-        <h1>Kyle Bridgemohansingh</h1>
-        <p class="tagline">Senior Software Engineer @ Google</p>
-        <div class="about">
-          <p>
-            Previously at Amazon. I build backend systems and data pipelines that other engineers depend on.
-          </p>
+  <header>
+    <h1>Kyle Bridgemohansingh</h1>
+    <p>I’m a senior software engineer at Google, where I build backend systems and data pipelines.
+      Previously, I worked on Payment Services at Amazon.</p>
+    <a href="https://linkedin.com/in/kylebsingh">LinkedIn <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3>Google</h3>
+        <div>
+          <h4>Senior Software Engineer</h4>
+          <p class="date">May 2022 – Present · Bay Area, CA</p>
+          <p>I build the infrastructure behind test metrics for Android and Googlebook developers,
+            from data ingestion and warehousing to visualization and reporting.</p>
         </div>
+      </article>
 
-        <nav class="section-nav">
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="https://linkedin.com/in/kylebsingh" target="_blank" class="linkedin-nav-link">
-            LinkedIn
-          </a>
-        </nav>
-      </div>
-    </div>
-
-    <div class="right-column">
-      <section id="experience">
-        <h2>Experience</h2>
-
-        <div class="company-group">
-          <h3 class="company-name">Google</h3>
-          <div class="timeline">
-            <div class="timeline-entry">
-              <h4>Senior Software Engineer</h4>
-              <p class="date">May 2022 - Present <span class="location">(Bay Area, CA)</span></p>
-              <p class="job-description">I build the infrastructure that Android and Googlebook developers use to visualize and track their test metrics. This includes building the pipelines to move data into our warehouse and revamping how we ingest metrics to allow for more granular, dimensionalized reporting.</p>
-            </div>
-          </div>
+      <article>
+        <h3>Amazon</h3>
+        <div>
+          <h4>Software Development Engineer</h4>
+          <p class="date">Mar 2019 – Jan 2022 · Remote</p>
+          <p>Worked on Amazon’s Payment Services, eliminating roughly 15% in latency overhead and
+            automating operational alerts.</p>
         </div>
-
-        <div class="company-group">
-          <h3 class="company-name">Amazon</h3>
-          <div class="timeline">
-            <div class="timeline-entry">
-              <h4>Software Development Engineer</h4>
-              <p class="date">Mar 2019 - Jan 2022 <span class="location">(Remote)</span></p>
-              <p class="job-description">Developed payment systems infrastructure for customer checkout, identified and resolved ~15% latency overhead, and implemented alarm automation and operational excellence improvements.</p>
-            </div>
-            <div class="timeline-entry">
-              <h4>Software Development Engineer Intern</h4>
-              <p class="date">Jan 2017 - Apr 2017 <span class="location">(Seattle, WA)</span></p>
-              <p class="job-description">Developed visual interface for 'Alexa for PC' app announced at CES 2018, connected AVS interfaces, and implemented C# directive deserializer with comprehensive unit tests.</p>
-            </div>
-          </div>
+        <div>
+          <h4>Software Development Engineer Intern</h4>
+          <p class="date">Jan 2017 – Apr 2017 · Seattle, WA</p>
+          <p>Built the user interface for Alexa for PC, announced at CES 2018, and integrated it with
+            Alexa Voice Service.</p>
         </div>
+      </article>
 
-        <div class="company-group">
-          <h3 class="company-name">University Health Network</h3>
-          <div class="timeline">
-            <div class="timeline-entry">
-              <h4>Developer Intern</h4>
-              <p class="date">Sep 2015 - Dec 2015 <span class="location">(Toronto, ON)</span></p>
-              <p class="job-description">Developed healthcare platform for patient records using Clojure and Reagent (ReactJS), implemented WebSockets for concurrent editing.</p>
-            </div>
-            <div class="timeline-entry">
-              <h4>Developer Intern</h4>
-              <p class="date">Jan 2015 - May 2015 <span class="location">(Toronto, ON)</span></p>
-              <p class="job-description">Built interactive hospital wayfinding web application using Phaser framework with optimized pathfinding algorithms and responsive UI.</p>
-            </div>
-          </div>
+      <article>
+        <h3>University Health Network</h3>
+        <div>
+          <h4>Developer Intern</h4>
+          <p class="date">Sep 2015 – Dec 2015 · Toronto, ON</p>
+          <p>Built a patient records application with Clojure and Reagent, using WebSockets to support
+            real-time collaborative editing.</p>
         </div>
-      </section>
-
-      <section id="education">
-        <h2>Education</h2>
-
-        <div class="company-group">
-          <h3 class="company-name">University of Toronto Scarborough</h3>
-          <div class="timeline">
-            <div class="timeline-entry">
-              <h4>Honours Bachelor's Degree, Computer Science</h4>
-              <p class="date">2012 - 2019 <span class="location">(Toronto, ON)</span></p>
-            </div>
-          </div>
+        <div>
+          <h4>Developer Intern</h4>
+          <p class="date">Jan 2015 – May 2015 · Toronto, ON</p>
+          <p>Built an interactive hospital wayfinding app with Phaser and optimized its route-finding algorithms.</p>
         </div>
-      </section>
-    </div>
-  </div>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>University of Toronto Scarborough</h3>
+        <div>
+          <h4>Honours Bachelor’s Degree, Computer Science</h4>
+          <p class="date">2012 – 2019 · Toronto, ON</p>
+        </div>
+      </article>
+    </section>
+  </main>
 </body>
 </html>
