@@ -1,14 +1,14 @@
-/* Gruvbox Color Palette */
+/* Flynt 2.0 Dark Color Palette */
 :root {
-  --bg-dark: #1d2021;
-  --bg-light: #3c3836;
-  --fg: #ebdbb2;
-  --fg-dim: #a89984;
-  --fg-darker: #928374;
-  --accent: #83a598;
-  --accent-bright: #8ec07c;
-  --yellow: #fabd2f;
-  --yellow-dim: #d79921;
+  --bg: #100E0C;
+  --bg-2: #1C1916;
+  --bg-3: #26231F;
+  --bg-4: #322F2B;
+  --tx: #F5EDD8;
+  --tx-2: #D8CEBC;
+  --tx-3: #A89A88;
+  --tx-4: #887768;
+  --amber: #D59C3A;
 }
 
 /* Reset and Base */
@@ -23,16 +23,17 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-  line-height: 1.6;
-  color: var(--fg-dim);
-  background-color: var(--bg-dark);
-  font-size: 16px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.65;
+  color: var(--tx-3);
+  background-color: var(--bg);
+  font-size: 15.5px;
+  -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: var(--accent);
-  color: var(--bg-dark);
+  background-color: var(--amber);
+  color: var(--bg);
 }
 
 /* Two Column Layout */
@@ -63,17 +64,22 @@ body {
 }
 
 .intro h1 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 3rem;
   font-weight: 700;
-  color: var(--yellow);
-  margin-bottom: 0.5rem;
-  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--amber);
+  margin-bottom: 0.6rem;
+  line-height: 1.08;
 }
 
 .intro .tagline {
-  font-size: 1.5rem;
-  color: var(--fg-dim);
-  margin-bottom: 2rem;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--tx-2);
+  margin-bottom: 1.75rem;
 }
 
 .intro .about {
@@ -81,7 +87,7 @@ body {
   margin-bottom: 3rem;
   font-size: 1.05rem;
   line-height: 1.8;
-  color: var(--fg-dim);
+  color: var(--tx-3);
 }
 
 /* Navigation Links */
@@ -93,12 +99,13 @@ body {
 }
 
 .section-nav a {
-  color: var(--fg-darker);
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--tx-4);
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  font-weight: 600;
+  font-weight: 500;
   transition: all 0.2s;
   display: flex;
   align-items: center;
@@ -110,26 +117,34 @@ body {
   display: inline-block;
   width: 2rem;
   height: 1px;
-  background-color: var(--fg-darker);
+  background-color: var(--tx-4);
   transition: all 0.2s;
 }
 
 .section-nav a:hover {
-  color: var(--fg);
+  color: var(--tx);
 }
 
 .section-nav a:hover::before {
   width: 4rem;
-  background-color: var(--fg);
+  background-color: var(--amber);
 }
 
 .linkedin-nav-link {
   margin-top: 1rem;
-  color: var(--accent) !important;
+  color: var(--amber) !important;
 }
 
 .linkedin-nav-link::before {
-  background-color: var(--accent) !important;
+  background-color: var(--amber) !important;
+}
+
+.linkedin-nav-link:hover {
+  color: var(--tx) !important;
+}
+
+.linkedin-nav-link:hover::before {
+  background-color: var(--amber) !important;
 }
 
 /* Right Column - Scrollable */
@@ -145,15 +160,16 @@ section {
 }
 
 section h2 {
-  font-size: 0.85rem;
-  color: var(--fg);
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  color: var(--tx-4);
   margin-bottom: 0.75rem;
-  font-weight: 600;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   position: sticky;
   top: 0;
-  background-color: var(--bg-dark);
+  background-color: var(--bg);
   padding: 0.75rem 0;
   z-index: 10;
 }
@@ -164,17 +180,19 @@ section h2 {
 }
 
 .company-name {
-  font-size: 1rem;
-  color: var(--yellow-dim);
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.08rem;
+  letter-spacing: -0.01em;
+  color: var(--tx);
   margin-bottom: 0.5rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Timeline styling */
 .timeline {
   position: relative;
   padding-left: 1.5rem;
-  border-left: 2px solid var(--bg-light);
+  border-left: 2px solid var(--bg-3);
   margin-left: 0.5rem;
 }
 
@@ -197,35 +215,36 @@ section h2 {
   top: 0.75rem;
   width: 6px;
   height: 6px;
-  background-color: var(--fg-darker);
+  background-color: var(--tx-4);
   border-radius: 50%;
 }
 
 .timeline-entry:hover {
-  background-color: rgba(60, 56, 54, 0.3);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  background-color: var(--bg-2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
 }
 
 .timeline-entry:hover::before {
-  background-color: var(--accent);
+  background-color: var(--amber);
 }
 
 .timeline-entry h4 {
-  font-size: 0.95rem;
-  color: var(--fg);
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.98rem;
+  color: var(--tx-2);
   margin-bottom: 0.15rem;
   font-weight: 600;
 }
 
 .date {
-  color: var(--fg-darker);
-  font-size: 0.8rem;
-  margin-bottom: 0.35rem;
-  font-family: monospace;
+  color: var(--tx-4);
+  font-size: 0.78rem;
+  margin-bottom: 0.4rem;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .location {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 }
 
 /* Animations */
@@ -304,11 +323,11 @@ section h2 {
     font-size: 0.68rem;
     letter-spacing: 0.05em;
     padding: 0.5rem 0.25rem;
-    background-color: rgba(60, 56, 54, 0.4);
-    border: 1px solid var(--bg-light);
+    background-color: var(--bg-2);
+    border: 1px solid var(--bg-3);
     border-radius: 4px;
-    color: var(--fg-dim);
-    font-family: monospace;
+    color: var(--tx-3);
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     font-weight: 500;
     text-align: center;
     justify-content: center;
@@ -322,20 +341,20 @@ section h2 {
   }
 
   .section-nav a:hover {
-    background-color: rgba(60, 56, 54, 0.6);
-    border-color: var(--accent);
-    color: var(--fg);
+    background-color: var(--bg-3);
+    border-color: var(--amber);
+    color: var(--tx);
   }
 
   .linkedin-nav-link {
-    background-color: rgba(131, 165, 152, 0.1) !important;
-    border-color: rgba(131, 165, 152, 0.3) !important;
+    background-color: rgba(213, 156, 58, 0.1) !important;
+    border-color: rgba(213, 156, 58, 0.35) !important;
     margin-top: 0 !important;
   }
 
   .linkedin-nav-link:hover {
-    background-color: rgba(131, 165, 152, 0.2) !important;
-    color: var(--accent-bright) !important;
+    background-color: rgba(213, 156, 58, 0.2) !important;
+    color: var(--tx) !important;
   }
 
   .right-column {
